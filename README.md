@@ -14,7 +14,7 @@ I turn repetitive road design tasks into practical tools: a browser toolkit for 
 | --- | --- |
 | [Road Geometric Design Toolkit](https://github.com/filipeberbert/road-geometric-design-tool) | Browser application for horizontal, vertical and speed-change lane calculations, with reports and Excel export. |
 | [Corridor Staking Report for Civil 3D](https://github.com/filipeberbert/civil3d-corridor-staking-report) | Turns a corridor model into a construction staking table, including ramp points that belong to another baseline. |
-| [Superelevation Editor for Civil 3D](https://github.com/filipeberbert/civil3d-superelevation-editor) (prototype) | Edits superelevation lane by lane, with a table and an editable diagram in one window. |
+| [Superelevation Editor for Civil 3D](https://github.com/filipeberbert/civil3d-superelevation-editor) | Edits superelevation lane by lane, checks it, and draws the slope arrows on the plan. |
 | [Alignment and Profile Reports for Civil 3D](https://github.com/filipeberbert/civil3d-alignment-profile-reports) | Writes horizontal and vertical geometry reports to Excel, directly from the model. |
 
 Each project page includes a worked verification example and states its scope and limits.
@@ -54,7 +54,7 @@ Three tools built around the documents and edits that take up time in a road des
 ## What I am developing
 
 - Python and Dynamo tools that work directly with the Civil 3D model.
-- Validation of the superelevation editor on live drawings.
+- Design checks and plan annotation inside the superelevation workflow.
 - Clearer connections between reference criteria, calculation logic and reviewable outputs.
 - Practical ways to improve workflows around Civil 3D and road design documentation.
 
